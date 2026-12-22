@@ -1,0 +1,1 @@
+import{n as e,t}from"./react-9dVMDXMB.js";import{t as n}from"./PageIntro-CslJgaOG.js";var r=t();function i(){return(0,r.jsx)(`div`,{className:`container-page`,children:(0,r.jsx)(n,{kicker:`404`,title:`This page [[isn't here.]]`,children:(0,r.jsx)(e,{to:`/`,className:`marker-hover`,children:`Back to the index →`})})})}export{i as default};
